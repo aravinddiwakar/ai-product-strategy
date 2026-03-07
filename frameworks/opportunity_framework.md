@@ -45,5 +45,6 @@ Estimate the potential impact of solving the problem.
 Metrics may include:
 
 • user engagement
+• user value
 • revenue potential
 • retention improvements
